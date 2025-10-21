@@ -1,0 +1,1132 @@
+Jul 19, 2025 11:12:26 AM MyPasswordApp actionPerformed
+INFO: Generated password: MR6H2Vw1> (Strength: Strength: Good)
+Jul 19, 2025 11:12:27 AM MyPasswordApp actionPerformed
+INFO: Generated password: CbUAU@AV^ (Strength: Strength: Good)
+Jul 19, 2025 12:29:17 PM MyPasswordApp actionPerformed
+INFO: Generated password: 88)yah)c= (Strength: Strength: Good)
+Jul 19, 2025 12:29:19 PM MyPasswordApp actionPerformed
+INFO: Generated password: i!2Ya$#t& (Strength: Strength: Strong)
+Jul 19, 2025 12:29:20 PM MyPasswordApp actionPerformed
+INFO: Generated password: 9854a>3$E (Strength: Strength: Strong)
+Jul 19, 2025 12:29:20 PM MyPasswordApp actionPerformed
+INFO: Generated password: 7IvAxih+F (Strength: Strength: Good)
+Jul 19, 2025 12:29:22 PM MyPasswordApp copyToClipboard
+INFO: Password copied to clipboard: 7IvAxih+F
+Jul 19, 2025 2:02:17 PM MyPasswordApp actionPerformed
+INFO: Generated password: 01vbA2kQJYxh (Strength: Strength: Good)
+Jul 19, 2025 2:02:18 PM MyPasswordApp actionPerformed
+INFO: Generated password: D8bY9@rr=hJY (Strength: Strength: Strong)
+Jul 19, 2025 2:02:47 PM MyPasswordApp actionPerformed
+INFO: Generated password: 5I(nAfFXs@4- (Strength: Strength: Strong)
+Jul 19, 2025 2:02:55 PM MyPasswordApp actionPerformed
+INFO: Generated password: dSVyA5B-Wd_S (Strength: Strength: Good)
+Jul 19, 2025 2:02:56 PM MyPasswordApp actionPerformed
+INFO: Generated password: DR)YaRGz1w59 (Strength: Strength: Strong)
+Jul 19, 2025 2:02:56 PM MyPasswordApp actionPerformed
+INFO: Generated password: D0VY5-B?$w^r (Strength: Strength: Strong)
+Jul 19, 2025 2:02:57 PM MyPasswordApp actionPerformed
+INFO: Generated password: d7VY75Dy$XBh (Strength: Strength: Strong)
+Jul 19, 2025 2:02:58 PM MyPasswordApp actionPerformed
+INFO: Generated password: D7V00d6S0q5v (Strength: Strength: Good)
+Jul 19, 2025 2:02:59 PM MyPasswordApp actionPerformed
+INFO: Generated password: ri7yLJZybMo0 (Strength: Strength: Good)
+Jul 19, 2025 2:02:59 PM MyPasswordApp actionPerformed
+INFO: Generated password: 5i5Sahgq?y87 (Strength: Strength: Good)
+Jul 19, 2025 2:03:00 PM MyPasswordApp actionPerformed
+INFO: Generated password: di)6d5VfSns% (Strength: Strength: Strong)
+Jul 19, 2025 2:03:18 PM MyPasswordApp actionPerformed
+INFO: Generated password: Dz46av (Strength: Strength: Weak)
+Jul 19, 2025 2:03:20 PM MyPasswordApp actionPerformed
+INFO: Generated password: Du1yA1 (Strength: Strength: Weak)
+Jul 19, 2025 2:03:21 PM MyPasswordApp actionPerformed
+INFO: Generated password: dIV5AQ (Strength: Strength: Weak)
+Jul 19, 2025 2:03:22 PM MyPasswordApp actionPerformed
+INFO: Generated password: dIv^Al (Strength: Strength: Weak)
+Jul 19, 2025 2:03:22 PM MyPasswordApp actionPerformed
+INFO: Generated password: di6F35 (Strength: Strength: Weak)
+Jul 19, 2025 2:03:23 PM MyPasswordApp actionPerformed
+INFO: Generated password: DiR7Av (Strength: Strength: Weak)
+Jul 19, 2025 2:03:30 PM MyPasswordApp actionPerformed
+INFO: Generated password: DKvy7o (Strength: Strength: Weak)
+Jul 19, 2025 2:03:34 PM MyPasswordApp actionPerformed
+INFO: Generated password: 6XVP0DN7ET (Strength: Strength: Weak)
+Jul 19, 2025 2:03:35 PM MyPasswordApp actionPerformed
+INFO: Generated password: 5y2O09H)j& (Strength: Strength: Strong)
+Jul 19, 2025 2:03:36 PM MyPasswordApp actionPerformed
+INFO: Generated password: dIVyaPwasz (Strength: Strength: Weak)
+Jul 19, 2025 2:03:36 PM MyPasswordApp actionPerformed
+INFO: Generated password: 9f4QASw+F5 (Strength: Strength: Good)
+Jul 19, 2025 2:03:37 PM MyPasswordApp actionPerformed
+INFO: Generated password: *9%6aGJgM@ (Strength: Strength: Strong)
+Jul 19, 2025 2:03:43 PM MyPasswordApp actionPerformed
+INFO: Generated password: 1IVYa^-n!j (Strength: Strength: Strong)
+Jul 19, 2025 2:03:43 PM MyPasswordApp actionPerformed
+INFO: Generated password: Oi73aw3Zy* (Strength: Strength: Good)
+Jul 19, 2025 2:03:45 PM MyPasswordApp actionPerformed
+INFO: Generated password: D2=312AS&p (Strength: Strength: Strong)
+Jul 19, 2025 2:03:48 PM MyPasswordApp actionPerformed
+INFO: Generated password: dIl0a_i?ss (Strength: Strength: Good)
+Jul 19, 2025 2:04:20 PM MyPasswordApp actionPerformed
+INFO: Generated password: !@VY1wdjwg (Strength: Strength: Strong)
+Jul 19, 2025 2:04:21 PM MyPasswordApp actionPerformed
+INFO: Generated password: d4V7a?e^2& (Strength: Strength: Strong)
+Jul 19, 2025 2:04:23 PM MyPasswordApp actionPerformed
+INFO: Generated password: S6v6aoSMT7 (Strength: Strength: Good)
+Jul 19, 2025 2:11:27 PM MyPasswordApp actionPerformed
+INFO: Generated password: #1Va1e+Igtvf (Strength: Strength: Strong)
+Jul 19, 2025 2:11:28 PM MyPasswordApp actionPerformed
+INFO: Generated password: D6V08P^A@e?M (Strength: Strength: Strong)
+Jul 19, 2025 2:11:29 PM MyPasswordApp actionPerformed
+INFO: Generated password: &RV7AoVlKh=h (Strength: Strength: Strong)
+Jul 19, 2025 2:11:30 PM MyPasswordApp actionPerformed
+INFO: Generated password: h(VYalb9D84* (Strength: Strength: Strong)
+Jul 19, 2025 2:11:37 PM MyPasswordApp actionPerformed
+SEVERE: Error generating password
+java.lang.IllegalArgumentException: Please select at least one option!
+	at MyPasswordApp.generatePassword(MyPasswordApp.java:181)
+	at MyPasswordApp.actionPerformed(MyPasswordApp.java:153)
+	at java.desktop/javax.swing.AbstractButton.fireActionPerformed(AbstractButton.java:1972)
+	at java.desktop/javax.swing.AbstractButton$Handler.actionPerformed(AbstractButton.java:2314)
+	at java.desktop/javax.swing.DefaultButtonModel.fireActionPerformed(DefaultButtonModel.java:407)
+	at java.desktop/javax.swing.DefaultButtonModel.setPressed(DefaultButtonModel.java:262)
+	at java.desktop/javax.swing.plaf.basic.BasicButtonListener.mouseReleased(BasicButtonListener.java:279)
+	at java.desktop/java.awt.Component.processMouseEvent(Component.java:6621)
+	at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3398)
+	at java.desktop/java.awt.Component.processEvent(Component.java:6386)
+	at java.desktop/java.awt.Container.processEvent(Container.java:2266)
+	at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:4996)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2324)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4828)
+	at java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948)
+	at java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4575)
+	at java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2310)
+	at java.desktop/java.awt.Window.dispatchEventImpl(Window.java:2780)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4828)
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:98)
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:747)
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:745)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87)
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:744)
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101)
+	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90)
+
+Jul 19, 2025 2:11:42 PM MyPasswordApp actionPerformed
+INFO: Generated password: dIG0PQHZRFAV (Strength: Strength: Good)
+Jul 19, 2025 2:11:47 PM MyPasswordApp actionPerformed
+INFO: Generated password: dIvhmaYgFqCX (Strength: Strength: Weak)
+Jul 19, 2025 2:11:50 PM MyPasswordApp actionPerformed
+INFO: Generated password: 87vDaGMcJnnE (Strength: Strength: Good)
+Jul 19, 2025 2:11:51 PM MyPasswordApp actionPerformed
+INFO: Generated password: DI1YhwiHhZGs (Strength: Strength: Good)
+Jul 19, 2025 2:11:53 PM MyPasswordApp actionPerformed
+INFO: Generated password: SMVYlatdyNKN (Strength: Strength: Weak)
+Jul 19, 2025 2:11:54 PM MyPasswordApp actionPerformed
+INFO: Generated password: dSfv7bXGkvfq (Strength: Strength: Good)
+Jul 19, 2025 2:11:57 PM MyPasswordApp actionPerformed
+INFO: Generated password: DI9yHOC2xpVQ (Strength: Strength: Good)
+Jul 19, 2025 2:11:58 PM MyPasswordApp actionPerformed
+INFO: Generated password: 8i54A0MfDYMM (Strength: Strength: Good)
+Jul 19, 2025 2:11:58 PM MyPasswordApp actionPerformed
+INFO: Generated password: dBvYAGeyjJVp (Strength: Strength: Weak)
+Jul 19, 2025 2:12:00 PM MyPasswordApp actionPerformed
+INFO: Generated password: 2CTY0$(YN-nI (Strength: Strength: Strong)
+Jul 19, 2025 2:12:02 PM MyPasswordApp actionPerformed
+INFO: Generated password: 8MV3A)DhW#(! (Strength: Strength: Strong)
+Jul 19, 2025 2:12:03 PM MyPasswordApp actionPerformed
+INFO: Generated password: dIVKaT5nc%t^ (Strength: Strength: Strong)
+Jul 19, 2025 2:12:03 PM MyPasswordApp actionPerformed
+INFO: Generated password: divratTwKU>6 (Strength: Strength: Good)
+Jul 19, 2025 2:12:04 PM MyPasswordApp actionPerformed
+INFO: Generated password: gIvUaz*3ebVG (Strength: Strength: Good)
+Jul 19, 2025 2:12:04 PM MyPasswordApp actionPerformed
+INFO: Generated password: =iVyaQ3GhtvT (Strength: Strength: Good)
+Jul 19, 2025 2:12:05 PM MyPasswordApp actionPerformed
+INFO: Generated password: DIZ9nvalnOUq (Strength: Strength: Good)
+Jul 19, 2025 2:12:06 PM MyPasswordApp actionPerformed
+INFO: Generated password: DI1376X0^Fnq (Strength: Strength: Strong)
+Jul 19, 2025 2:15:07 PM MyPasswordApp toggleTheme
+INFO: Theme toggled to Light
+Jul 19, 2025 2:15:08 PM MyPasswordApp toggleTheme
+INFO: Theme toggled to Dark
+Jul 19, 2025 2:15:10 PM MyPasswordApp toggleTheme
+INFO: Theme toggled to Light
+Jul 19, 2025 2:15:11 PM MyPasswordApp toggleTheme
+INFO: Theme toggled to Dark
+Jul 19, 2025 2:15:14 PM MyPasswordApp toggleTheme
+INFO: Theme toggled to Light
+Jul 19, 2025 2:15:18 PM MyPasswordApp toggleTheme
+INFO: Theme toggled to Dark
+Jul 19, 2025 2:24:28 PM MyPasswordApp actionPerformed
+INFO: Generated password: DI7YANk^K@@K (Strength: Strength: Strong)
+Jul 19, 2025 2:24:30 PM MyPasswordApp actionPerformed
+INFO: Generated password: dIvMAkZ#J?nB (Strength: Strength: Good)
+Jul 19, 2025 2:24:31 PM MyPasswordApp actionPerformed
+INFO: Generated password: d?VYAe49R^vw (Strength: Strength: Strong)
+Jul 19, 2025 3:34:50 PM MyPasswordApp toggleTheme
+INFO: Theme toggled to Light
+Jul 19, 2025 3:34:51 PM MyPasswordApp toggleTheme
+INFO: Theme toggled to Dark
+Jul 19, 2025 3:35:20 PM MyPasswordApp actionPerformed
+INFO: Generated password: 4#V3r2eBPr) (Strength: Strength: Strong)
+Jul 19, 2025 3:35:30 PM MyPasswordApp copyToClipboard
+INFO: Password copied to clipboard: 4#V3r2eBPr)
+Jul 19, 2025 3:35:52 PM MyPasswordApp actionPerformed
+INFO: Generated password: DFv4AMN^Gy3 (Strength: Strength: Strong)
+Jul 19, 2025 3:35:54 PM MyPasswordApp actionPerformed
+INFO: Generated password: Diyy4oFBtjl (Strength: Strength: Good)
+Jul 21, 2025 9:49:58 AM MyPasswordApp toggleTheme
+INFO: Theme toggled to Light
+Jul 21, 2025 9:49:59 AM MyPasswordApp toggleTheme
+INFO: Theme toggled to Dark
+Jul 21, 2025 9:50:13 AM MyPasswordApp actionPerformed
+INFO: Generated password: D4Py6eL@qcK8) (Strength: Strength: Strong)
+Jul 21, 2025 9:50:15 AM MyPasswordApp actionPerformed
+INFO: Generated password: d9VYA2xNZAHUe (Strength: Strength: Good)
+Jul 21, 2025 9:50:16 AM MyPasswordApp actionPerformed
+INFO: Generated password: di6yaZ30RA%P? (Strength: Strength: Strong)
+Jul 21, 2025 9:50:18 AM MyPasswordApp actionPerformed
+INFO: Generated password: d$4Nad2Gn85d) (Strength: Strength: Strong)
+Jul 21, 2025 9:50:20 AM MyPasswordApp actionPerformed
+INFO: Generated password: D20KaolvgQUDU (Strength: Strength: Good)
+Jul 21, 2025 9:50:24 AM MyPasswordApp actionPerformed
+INFO: Generated password: =T>6XZl!+&(1N (Strength: Strength: Strong)
+Jul 21, 2025 9:50:28 AM MyPasswordApp actionPerformed
+INFO: Generated password: wf552?a%7!^zu (Strength: Strength: Good)
+Jul 21, 2025 9:50:29 AM MyPasswordApp actionPerformed
+INFO: Generated password: DiV8awav)6c-j (Strength: Strength: Strong)
+Jul 21, 2025 9:50:34 AM MyPasswordApp actionPerformed
+INFO: Generated password: $I$4a7$<5(>)) (Strength: Strength: Strong)
+Jul 21, 2025 9:50:39 AM MyPasswordApp actionPerformed
+INFO: Generated password: s70yARhKngRY> (Strength: Strength: Good)
+Jul 21, 2025 9:50:42 AM MyPasswordApp actionPerformed
+INFO: Generated password: 17g45GlufLOF4 (Strength: Strength: Good)
+Jul 21, 2025 9:50:43 AM MyPasswordApp actionPerformed
+INFO: Generated password: kIHyaYtWo4vYP (Strength: Strength: Good)
+Jul 21, 2025 9:50:46 AM MyPasswordApp actionPerformed
+INFO: Generated password: D845Arhl5k+hT (Strength: Strength: Good)
+Jul 21, 2025 9:50:51 AM MyPasswordApp actionPerformed
+SEVERE: Error generating password
+java.lang.IllegalArgumentException: Please select at least one option!
+	at MyPasswordApp.generatePassword(MyPasswordApp.java:181)
+	at MyPasswordApp.actionPerformed(MyPasswordApp.java:153)
+	at java.desktop/javax.swing.AbstractButton.fireActionPerformed(AbstractButton.java:1972)
+	at java.desktop/javax.swing.AbstractButton$Handler.actionPerformed(AbstractButton.java:2314)
+	at java.desktop/javax.swing.DefaultButtonModel.fireActionPerformed(DefaultButtonModel.java:407)
+	at java.desktop/javax.swing.DefaultButtonModel.setPressed(DefaultButtonModel.java:262)
+	at java.desktop/javax.swing.plaf.basic.BasicButtonListener.mouseReleased(BasicButtonListener.java:279)
+	at java.desktop/java.awt.Component.processMouseEvent(Component.java:6621)
+	at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3398)
+	at java.desktop/java.awt.Component.processEvent(Component.java:6386)
+	at java.desktop/java.awt.Container.processEvent(Container.java:2266)
+	at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:4996)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2324)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4828)
+	at java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948)
+	at java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4575)
+	at java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2310)
+	at java.desktop/java.awt.Window.dispatchEventImpl(Window.java:2780)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4828)
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:98)
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:747)
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:745)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87)
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:744)
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101)
+	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90)
+
+Jul 21, 2025 9:50:58 AM MyPasswordApp actionPerformed
+INFO: Generated password: dIJ99EJUXHXSF (Strength: Strength: Good)
+Jul 21, 2025 9:51:02 AM MyPasswordApp copyToClipboard
+INFO: Password copied to clipboard: dIJ99EJUXHXSF
+Jul 21, 2025 12:20:44 PM MyPasswordApp actionPerformed
+INFO: Generated password: fr38RG9v4Yfs (Strength: Strength: Good)
+Jul 21, 2025 12:20:45 PM MyPasswordApp actionPerformed
+INFO: Generated password: 3$JWRw17g+Aw (Strength: Strength: Strong)
+Jul 21, 2025 12:20:50 PM MyPasswordApp actionPerformed
+INFO: Generated password: frvw31E934K2 (Strength: Strength: Good)
+Jul 21, 2025 12:20:51 PM MyPasswordApp actionPerformed
+INFO: Generated password: F-IW2GARGtz8 (Strength: Strength: Good)
+Jul 21, 2025 12:20:52 PM MyPasswordApp actionPerformed
+INFO: Generated password: fRgW1w4r7#s< (Strength: Strength: Strong)
+Jul 21, 2025 1:15:04 PM MyPasswordApp toggleTheme
+INFO: Theme toggled to Light
+Jul 21, 2025 1:15:05 PM MyPasswordApp toggleTheme
+INFO: Theme toggled to Dark
+Jul 21, 2025 1:15:16 PM MyPasswordApp actionPerformed
+INFO: Generated password: 52lva%BuaaN*K (Strength: Strength: Strong)
+Jul 21, 2025 1:15:21 PM MyPasswordApp actionPerformed
+INFO: Generated password: bG5p-h0uvpVM= (Strength: Strength: Good)
+Jul 21, 2025 1:15:25 PM MyPasswordApp actionPerformed
+INFO: Generated password: k13yA<sc9tvx% (Strength: Strength: Strong)
+Jul 21, 2025 1:15:30 PM MyPasswordApp actionPerformed
+INFO: Generated password: 5i4y59FA3J-)J (Strength: Strength: Strong)
+Jul 21, 2025 1:15:34 PM MyPasswordApp actionPerformed
+INFO: Generated password: Di@yA@(vOSaw$ (Strength: Strength: Good)
+Jul 21, 2025 1:15:38 PM MyPasswordApp actionPerformed
+INFO: Generated password: jiv23JUDv3kKI (Strength: Strength: Good)
+Jul 21, 2025 1:15:39 PM MyPasswordApp actionPerformed
+INFO: Generated password: dG6yaWPyCdaR3 (Strength: Strength: Good)
+Jul 21, 2025 1:15:49 PM MyPasswordApp actionPerformed
+SEVERE: Error generating password
+java.lang.IllegalArgumentException: Please select at least one option!
+	at MyPasswordApp.generatePassword(MyPasswordApp.java:181)
+	at MyPasswordApp.actionPerformed(MyPasswordApp.java:153)
+	at java.desktop/javax.swing.AbstractButton.fireActionPerformed(AbstractButton.java:1972)
+	at java.desktop/javax.swing.AbstractButton$Handler.actionPerformed(AbstractButton.java:2314)
+	at java.desktop/javax.swing.DefaultButtonModel.fireActionPerformed(DefaultButtonModel.java:407)
+	at java.desktop/javax.swing.DefaultButtonModel.setPressed(DefaultButtonModel.java:262)
+	at java.desktop/javax.swing.plaf.basic.BasicButtonListener.mouseReleased(BasicButtonListener.java:279)
+	at java.desktop/java.awt.Component.processMouseEvent(Component.java:6621)
+	at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3398)
+	at java.desktop/java.awt.Component.processEvent(Component.java:6386)
+	at java.desktop/java.awt.Container.processEvent(Container.java:2266)
+	at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:4996)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2324)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4828)
+	at java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948)
+	at java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4575)
+	at java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2310)
+	at java.desktop/java.awt.Window.dispatchEventImpl(Window.java:2780)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4828)
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:98)
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:747)
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:745)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87)
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:744)
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101)
+	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90)
+
+Jul 21, 2025 1:15:57 PM MyPasswordApp actionPerformed
+INFO: Generated password: DOJ1TJFWXBJQA (Strength: Strength: Weak)
+Jul 21, 2025 1:15:58 PM MyPasswordApp actionPerformed
+INFO: Generated password: BiHI5LBPXPIXE (Strength: Strength: Good)
+Jul 21, 2025 1:16:04 PM MyPasswordApp actionPerformed
+INFO: Generated password: 5i043*ZpkYFSH (Strength: Strength: Good)
+Jul 21, 2025 1:16:08 PM MyPasswordApp copyToClipboard
+INFO: Password copied to clipboard: 5i043*ZpkYFSH
+Jul 21, 2025 2:03:59 PM MyPasswordApp toggleTheme
+INFO: Theme toggled to Light
+Jul 21, 2025 2:04:01 PM MyPasswordApp toggleTheme
+INFO: Theme toggled to Dark
+Jul 21, 2025 2:04:13 PM MyPasswordApp actionPerformed
+INFO: Generated password: 184y2nuzBx78L (Strength: Strength: Good)
+Jul 21, 2025 2:04:14 PM MyPasswordApp actionPerformed
+INFO: Generated password: dTVy0?CufVOrX (Strength: Strength: Good)
+Jul 21, 2025 2:04:15 PM MyPasswordApp actionPerformed
+INFO: Generated password: dIV05%Jk!?*tl (Strength: Strength: Strong)
+Jul 21, 2025 2:04:18 PM MyPasswordApp actionPerformed
+INFO: Generated password: D?(qLUTUK45$9 (Strength: Strength: Strong)
+Jul 21, 2025 2:08:19 PM MyPasswordApp toggleTheme
+INFO: Theme toggled to Light
+Jul 21, 2025 2:08:20 PM MyPasswordApp toggleTheme
+INFO: Theme toggled to Dark
+Jul 21, 2025 2:08:30 PM MyPasswordApp actionPerformed
+INFO: Generated password: divkP*amr1w_A (Strength: Strength: Good)
+Jul 21, 2025 2:08:31 PM MyPasswordApp actionPerformed
+INFO: Generated password: 9VvDAGlY^@=#+ (Strength: Strength: Strong)
+Jul 21, 2025 2:08:31 PM MyPasswordApp actionPerformed
+INFO: Generated password: Jiv4A@>r2Y9#Y (Strength: Strength: Strong)
+Jul 21, 2025 2:08:34 PM MyPasswordApp actionPerformed
+INFO: Generated password: <N%XCOGtEqox5 (Strength: Strength: Strong)
+Jul 21, 2025 2:08:35 PM MyPasswordApp actionPerformed
+INFO: Generated password: dsB@?1f3V+_eV (Strength: Strength: Strong)
+Jul 21, 2025 2:08:38 PM MyPasswordApp actionPerformed
+INFO: Generated password: dI62Ambl@v4a^ (Strength: Strength: Strong)
+Jul 21, 2025 2:08:42 PM MyPasswordApp actionPerformed
+INFO: Generated password: d2v29S42M_?C5 (Strength: Strength: Good)
+Jul 21, 2025 2:08:46 PM MyPasswordApp actionPerformed
+INFO: Generated password: DiVy1Me#hj&zh (Strength: Strength: Strong)
+Jul 21, 2025 2:08:49 PM MyPasswordApp actionPerformed
+INFO: Generated password: pIvUaqd4ek9FW (Strength: Strength: Good)
+Jul 21, 2025 2:08:55 PM MyPasswordApp actionPerformed
+SEVERE: Error generating password
+java.lang.IllegalArgumentException: Please select at least one option!
+	at MyPasswordApp.generatePassword(MyPasswordApp.java:181)
+	at MyPasswordApp.actionPerformed(MyPasswordApp.java:153)
+	at java.desktop/javax.swing.AbstractButton.fireActionPerformed(AbstractButton.java:1972)
+	at java.desktop/javax.swing.AbstractButton$Handler.actionPerformed(AbstractButton.java:2314)
+	at java.desktop/javax.swing.DefaultButtonModel.fireActionPerformed(DefaultButtonModel.java:407)
+	at java.desktop/javax.swing.DefaultButtonModel.setPressed(DefaultButtonModel.java:262)
+	at java.desktop/javax.swing.plaf.basic.BasicButtonListener.mouseReleased(BasicButtonListener.java:279)
+	at java.desktop/java.awt.Component.processMouseEvent(Component.java:6621)
+	at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3398)
+	at java.desktop/java.awt.Component.processEvent(Component.java:6386)
+	at java.desktop/java.awt.Container.processEvent(Container.java:2266)
+	at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:4996)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2324)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4828)
+	at java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948)
+	at java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4575)
+	at java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2310)
+	at java.desktop/java.awt.Window.dispatchEventImpl(Window.java:2780)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4828)
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:98)
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:747)
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:745)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87)
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:744)
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101)
+	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90)
+
+Jul 21, 2025 2:09:02 PM MyPasswordApp actionPerformed
+INFO: Generated password: 1Cvy9Ou_geqxB (Strength: Strength: Good)
+Jul 21, 2025 2:09:05 PM MyPasswordApp copyToClipboard
+INFO: Password copied to clipboard: 1Cvy9Ou_geqxB
+Jul 21, 2025 2:11:23 PM MyPasswordApp toggleTheme
+INFO: Theme toggled to Light
+Jul 21, 2025 2:11:25 PM MyPasswordApp toggleTheme
+INFO: Theme toggled to Dark
+Jul 21, 2025 2:11:39 PM MyPasswordApp actionPerformed
+INFO: Generated password: a6vyakZHOCfR (Strength: Strength: Good)
+Jul 21, 2025 2:11:43 PM MyPasswordApp actionPerformed
+INFO: Generated password: pQw-(wQ#kUgZ (Strength: Strength: Good)
+Jul 21, 2025 2:11:47 PM MyPasswordApp actionPerformed
+INFO: Generated password: fIvyum!(<hz2 (Strength: Strength: Strong)
+Jul 21, 2025 2:11:50 PM MyPasswordApp actionPerformed
+INFO: Generated password: di3y!R_3!+B_ (Strength: Strength: Strong)
+Jul 21, 2025 2:11:53 PM MyPasswordApp actionPerformed
+INFO: Generated password: L4LyH$x>CEe< (Strength: Strength: Strong)
+Jul 21, 2025 2:11:57 PM MyPasswordApp actionPerformed
+INFO: Generated password: Ds3Ya5u84Tr9 (Strength: Strength: Good)
+Jul 21, 2025 2:12:03 PM MyPasswordApp actionPerformed
+SEVERE: Error generating password
+java.lang.IllegalArgumentException: Please select at least one option!
+	at MyPasswordApp.generatePassword(MyPasswordApp.java:181)
+	at MyPasswordApp.actionPerformed(MyPasswordApp.java:153)
+	at java.desktop/javax.swing.AbstractButton.fireActionPerformed(AbstractButton.java:1972)
+	at java.desktop/javax.swing.AbstractButton$Handler.actionPerformed(AbstractButton.java:2314)
+	at java.desktop/javax.swing.DefaultButtonModel.fireActionPerformed(DefaultButtonModel.java:407)
+	at java.desktop/javax.swing.DefaultButtonModel.setPressed(DefaultButtonModel.java:262)
+	at java.desktop/javax.swing.plaf.basic.BasicButtonListener.mouseReleased(BasicButtonListener.java:279)
+	at java.desktop/java.awt.Component.processMouseEvent(Component.java:6621)
+	at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3398)
+	at java.desktop/java.awt.Component.processEvent(Component.java:6386)
+	at java.desktop/java.awt.Container.processEvent(Container.java:2266)
+	at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:4996)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2324)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4828)
+	at java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948)
+	at java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4575)
+	at java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2310)
+	at java.desktop/java.awt.Window.dispatchEventImpl(Window.java:2780)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4828)
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:98)
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:747)
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:745)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87)
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:744)
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101)
+	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90)
+
+Jul 21, 2025 2:12:07 PM MyPasswordApp actionPerformed
+SEVERE: Error generating password
+java.lang.IllegalArgumentException: Please select at least one option!
+	at MyPasswordApp.generatePassword(MyPasswordApp.java:181)
+	at MyPasswordApp.actionPerformed(MyPasswordApp.java:153)
+	at java.desktop/javax.swing.AbstractButton.fireActionPerformed(AbstractButton.java:1972)
+	at java.desktop/javax.swing.AbstractButton$Handler.actionPerformed(AbstractButton.java:2314)
+	at java.desktop/javax.swing.DefaultButtonModel.fireActionPerformed(DefaultButtonModel.java:407)
+	at java.desktop/javax.swing.DefaultButtonModel.setPressed(DefaultButtonModel.java:262)
+	at java.desktop/javax.swing.plaf.basic.BasicButtonListener.mouseReleased(BasicButtonListener.java:279)
+	at java.desktop/java.awt.Component.processMouseEvent(Component.java:6621)
+	at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3398)
+	at java.desktop/java.awt.Component.processEvent(Component.java:6386)
+	at java.desktop/java.awt.Container.processEvent(Container.java:2266)
+	at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:4996)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2324)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4828)
+	at java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948)
+	at java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4575)
+	at java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2310)
+	at java.desktop/java.awt.Window.dispatchEventImpl(Window.java:2780)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4828)
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:98)
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:747)
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:745)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87)
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:744)
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101)
+	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90)
+
+Jul 21, 2025 2:12:10 PM MyPasswordApp actionPerformed
+INFO: Generated password: 9KDy6AEHAHKY (Strength: Strength: Good)
+Jul 21, 2025 2:12:11 PM MyPasswordApp actionPerformed
+INFO: Generated password: DZV2aLUCCJAL (Strength: Strength: Good)
+Jul 21, 2025 2:12:14 PM MyPasswordApp actionPerformed
+INFO: Generated password: DjvYaBHi%2mj (Strength: Strength: Strong)
+Jul 21, 2025 2:12:18 PM MyPasswordApp copyToClipboard
+INFO: Password copied to clipboard: DjvYaBHi%2mj
+Jul 21, 2025 2:15:46 PM MyPasswordApp toggleTheme
+INFO: Theme toggled to Light
+Jul 21, 2025 2:15:48 PM MyPasswordApp toggleTheme
+INFO: Theme toggled to Dark
+Jul 21, 2025 2:16:00 PM MyPasswordApp actionPerformed
+INFO: Generated password: 9IV2A_z0(q@nH (Strength: Strength: Strong)
+Jul 21, 2025 2:16:01 PM MyPasswordApp actionPerformed
+INFO: Generated password: 2ihYAHzp5LS!U (Strength: Strength: Strong)
+Jul 21, 2025 2:16:02 PM MyPasswordApp actionPerformed
+INFO: Generated password: #IUyag<owck0q (Strength: Strength: Strong)
+Jul 21, 2025 2:16:04 PM MyPasswordApp actionPerformed
+INFO: Generated password: DEbL1ENbtXgDb (Strength: Strength: Good)
+Jul 21, 2025 2:16:08 PM MyPasswordApp actionPerformed
+INFO: Generated password: D=1yA0!54$5od (Strength: Strength: Strong)
+Jul 21, 2025 2:16:11 PM MyPasswordApp actionPerformed
+INFO: Generated password: DIV6A%XTR6YTS (Strength: Strength: Good)
+Jul 21, 2025 2:16:14 PM MyPasswordApp actionPerformed
+INFO: Generated password: 5i6YSs>=Uh+tv (Strength: Strength: Good)
+Jul 21, 2025 2:16:20 PM MyPasswordApp actionPerformed
+INFO: Generated password: Ci1yA2X0RTJIQ (Strength: Strength: Good)
+Jul 21, 2025 2:16:22 PM MyPasswordApp actionPerformed
+INFO: Generated password: 1IiiP8@S)EUHf (Strength: Strength: Strong)
+Jul 21, 2025 2:16:30 PM MyPasswordApp actionPerformed
+SEVERE: Error generating password
+java.lang.IllegalArgumentException: Please select at least one option!
+	at MyPasswordApp.generatePassword(MyPasswordApp.java:181)
+	at MyPasswordApp.actionPerformed(MyPasswordApp.java:153)
+	at java.desktop/javax.swing.AbstractButton.fireActionPerformed(AbstractButton.java:1972)
+	at java.desktop/javax.swing.AbstractButton$Handler.actionPerformed(AbstractButton.java:2314)
+	at java.desktop/javax.swing.DefaultButtonModel.fireActionPerformed(DefaultButtonModel.java:407)
+	at java.desktop/javax.swing.DefaultButtonModel.setPressed(DefaultButtonModel.java:262)
+	at java.desktop/javax.swing.plaf.basic.BasicButtonListener.mouseReleased(BasicButtonListener.java:279)
+	at java.desktop/java.awt.Component.processMouseEvent(Component.java:6621)
+	at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3398)
+	at java.desktop/java.awt.Component.processEvent(Component.java:6386)
+	at java.desktop/java.awt.Container.processEvent(Container.java:2266)
+	at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:4996)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2324)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4828)
+	at java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948)
+	at java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4575)
+	at java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2310)
+	at java.desktop/java.awt.Window.dispatchEventImpl(Window.java:2780)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4828)
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:98)
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:747)
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:745)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87)
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:744)
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101)
+	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90)
+
+Jul 21, 2025 2:16:37 PM MyPasswordApp actionPerformed
+SEVERE: Error generating password
+java.lang.IllegalArgumentException: Please select at least one option!
+	at MyPasswordApp.generatePassword(MyPasswordApp.java:181)
+	at MyPasswordApp.actionPerformed(MyPasswordApp.java:153)
+	at java.desktop/javax.swing.AbstractButton.fireActionPerformed(AbstractButton.java:1972)
+	at java.desktop/javax.swing.AbstractButton$Handler.actionPerformed(AbstractButton.java:2314)
+	at java.desktop/javax.swing.DefaultButtonModel.fireActionPerformed(DefaultButtonModel.java:407)
+	at java.desktop/javax.swing.DefaultButtonModel.setPressed(DefaultButtonModel.java:262)
+	at java.desktop/javax.swing.plaf.basic.BasicButtonListener.mouseReleased(BasicButtonListener.java:279)
+	at java.desktop/java.awt.Component.processMouseEvent(Component.java:6621)
+	at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3398)
+	at java.desktop/java.awt.Component.processEvent(Component.java:6386)
+	at java.desktop/java.awt.Container.processEvent(Container.java:2266)
+	at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:4996)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2324)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4828)
+	at java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948)
+	at java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4575)
+	at java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2310)
+	at java.desktop/java.awt.Window.dispatchEventImpl(Window.java:2780)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4828)
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:98)
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:747)
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:745)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87)
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:744)
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101)
+	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90)
+
+Jul 21, 2025 2:16:41 PM MyPasswordApp actionPerformed
+INFO: Generated password: D66Q9ESRZEJHZ (Strength: Strength: Weak)
+Jul 21, 2025 2:16:47 PM MyPasswordApp actionPerformed
+INFO: Generated password: DQKYas*vlk>!W (Strength: Strength: Good)
+Jul 21, 2025 2:17:03 PM MyPasswordApp actionPerformed
+INFO: Generated password: 5v5YA1m7gFAr@ (Strength: Strength: Strong)
+Jul 21, 2025 2:17:04 PM MyPasswordApp actionPerformed
+INFO: Generated password: 2dV8rX_Z5@m4R (Strength: Strength: Strong)
+Jul 21, 2025 2:17:07 PM MyPasswordApp copyToClipboard
+INFO: Password copied to clipboard: 2dV8rX_Z5@m4R
+Jul 21, 2025 2:20:30 PM MyPasswordApp toggleTheme
+INFO: Theme toggled to Light
+Jul 21, 2025 2:20:31 PM MyPasswordApp toggleTheme
+INFO: Theme toggled to Dark
+Jul 21, 2025 2:20:44 PM MyPasswordApp actionPerformed
+INFO: Generated password: 0iv2aQ3LA14y_U (Strength: Strength: Good)
+Jul 21, 2025 2:20:45 PM MyPasswordApp actionPerformed
+INFO: Generated password: DIhYA?j%zrony5 (Strength: Strength: Strong)
+Jul 21, 2025 2:20:46 PM MyPasswordApp actionPerformed
+INFO: Generated password: Hx3yAHzEv5?H&0 (Strength: Strength: Strong)
+Jul 21, 2025 2:20:49 PM MyPasswordApp actionPerformed
+INFO: Generated password: FXS0>0@=<yOHrV (Strength: Strength: Strong)
+Jul 21, 2025 2:20:53 PM MyPasswordApp actionPerformed
+INFO: Generated password: Div9A&tk_ve_7j (Strength: Strength: Strong)
+Jul 21, 2025 2:20:57 PM MyPasswordApp actionPerformed
+INFO: Generated password: diV6V?F7KX$IU$ (Strength: Strength: Strong)
+Jul 21, 2025 2:21:01 PM MyPasswordApp actionPerformed
+INFO: Generated password: hpL27d^kCCyC!$ (Strength: Strength: Strong)
+Jul 21, 2025 2:21:07 PM MyPasswordApp actionPerformed
+INFO: Generated password: wiO3AupBvgqZK3 (Strength: Strength: Good)
+Jul 21, 2025 2:21:15 PM MyPasswordApp actionPerformed
+SEVERE: Error generating password
+java.lang.IllegalArgumentException: Please select at least one option!
+	at MyPasswordApp.generatePassword(MyPasswordApp.java:181)
+	at MyPasswordApp.actionPerformed(MyPasswordApp.java:153)
+	at java.desktop/javax.swing.AbstractButton.fireActionPerformed(AbstractButton.java:1972)
+	at java.desktop/javax.swing.AbstractButton$Handler.actionPerformed(AbstractButton.java:2314)
+	at java.desktop/javax.swing.DefaultButtonModel.fireActionPerformed(DefaultButtonModel.java:407)
+	at java.desktop/javax.swing.DefaultButtonModel.setPressed(DefaultButtonModel.java:262)
+	at java.desktop/javax.swing.plaf.basic.BasicButtonListener.mouseReleased(BasicButtonListener.java:279)
+	at java.desktop/java.awt.Component.processMouseEvent(Component.java:6621)
+	at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3398)
+	at java.desktop/java.awt.Component.processEvent(Component.java:6386)
+	at java.desktop/java.awt.Container.processEvent(Container.java:2266)
+	at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:4996)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2324)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4828)
+	at java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948)
+	at java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4575)
+	at java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2310)
+	at java.desktop/java.awt.Window.dispatchEventImpl(Window.java:2780)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4828)
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:98)
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:747)
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:745)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87)
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:744)
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101)
+	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90)
+
+Jul 21, 2025 2:21:20 PM MyPasswordApp actionPerformed
+SEVERE: Error generating password
+java.lang.IllegalArgumentException: Please select at least one option!
+	at MyPasswordApp.generatePassword(MyPasswordApp.java:181)
+	at MyPasswordApp.actionPerformed(MyPasswordApp.java:153)
+	at java.desktop/javax.swing.AbstractButton.fireActionPerformed(AbstractButton.java:1972)
+	at java.desktop/javax.swing.AbstractButton$Handler.actionPerformed(AbstractButton.java:2314)
+	at java.desktop/javax.swing.DefaultButtonModel.fireActionPerformed(DefaultButtonModel.java:407)
+	at java.desktop/javax.swing.DefaultButtonModel.setPressed(DefaultButtonModel.java:262)
+	at java.desktop/javax.swing.plaf.basic.BasicButtonListener.mouseReleased(BasicButtonListener.java:279)
+	at java.desktop/java.awt.Component.processMouseEvent(Component.java:6621)
+	at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3398)
+	at java.desktop/java.awt.Component.processEvent(Component.java:6386)
+	at java.desktop/java.awt.Container.processEvent(Container.java:2266)
+	at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:4996)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2324)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4828)
+	at java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948)
+	at java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4575)
+	at java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2310)
+	at java.desktop/java.awt.Window.dispatchEventImpl(Window.java:2780)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4828)
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:98)
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:747)
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:745)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87)
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:744)
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101)
+	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90)
+
+Jul 21, 2025 2:21:27 PM MyPasswordApp actionPerformed
+INFO: Generated password: N8vyOSPXVCZJIC (Strength: Strength: Good)
+Jul 21, 2025 2:21:32 PM MyPasswordApp actionPerformed
+INFO: Generated password: d5VyAW8ml!Gt6V (Strength: Strength: Strong)
+Jul 21, 2025 2:21:37 PM MyPasswordApp copyToClipboard
+INFO: Password copied to clipboard: d5VyAW8ml!Gt6V
+Jul 21, 2025 3:58:42 PM MyPasswordApp toggleTheme
+INFO: Theme toggled to Light
+Jul 21, 2025 3:59:18 PM MyPasswordApp toggleTheme
+INFO: Theme toggled to Dark
+Jul 21, 2025 4:03:16 PM MyPasswordApp toggleTheme
+INFO: Theme toggled to Light
+Jul 21, 2025 4:04:51 PM MyPasswordApp toggleTheme
+INFO: Theme toggled to Dark
+Jul 21, 2025 4:04:53 PM MyPasswordApp actionPerformed
+INFO: Generated password: d8vY97WDRQ3L (Strength: Strength: Good)
+Jul 21, 2025 4:05:13 PM MyPasswordApp actionPerformed
+INFO: Generated password: 1266akgN8cdr (Strength: Strength: Good)
+Jul 21, 2025 4:05:14 PM MyPasswordApp actionPerformed
+INFO: Generated password: d3v0?(0IofSW (Strength: Strength: Strong)
+Jul 21, 2025 9:01:53 PM MyPasswordApp toggleTheme
+INFO: Theme toggled to Light
+Jul 21, 2025 9:01:54 PM MyPasswordApp toggleTheme
+INFO: Theme toggled to Dark
+Jul 21, 2025 9:02:10 PM MyPasswordApp actionPerformed
+INFO: Generated password: div166NuT-1V6 (Strength: Strength: Good)
+Jul 21, 2025 9:02:12 PM MyPasswordApp actionPerformed
+INFO: Generated password: di7yA^o13^r)E (Strength: Strength: Strong)
+Jul 21, 2025 9:02:15 PM MyPasswordApp actionPerformed
+INFO: Generated password: xDwpml>q39F>9 (Strength: Strength: Good)
+Jul 21, 2025 9:02:21 PM MyPasswordApp actionPerformed
+INFO: Generated password: d8V#Ab-p49v52 (Strength: Strength: Strong)
+Jul 21, 2025 9:02:24 PM MyPasswordApp actionPerformed
+INFO: Generated password: d9vyAQB*WQT77 (Strength: Strength: Good)
+Jul 21, 2025 9:02:28 PM MyPasswordApp actionPerformed
+INFO: Generated password: h3Vyact-&BtS$ (Strength: Strength: Strong)
+Jul 21, 2025 9:02:31 PM MyPasswordApp actionPerformed
+INFO: Generated password: E6VY0R38pn5f3 (Strength: Strength: Good)
+Jul 21, 2025 9:02:34 PM MyPasswordApp actionPerformed
+INFO: Generated password: d5VyaS?&Gk)aN (Strength: Strength: Strong)
+Jul 21, 2025 9:02:43 PM MyPasswordApp actionPerformed
+SEVERE: Error generating password
+java.lang.IllegalArgumentException: Please select at least one option!
+	at MyPasswordApp.generatePassword(MyPasswordApp.java:181)
+	at MyPasswordApp.actionPerformed(MyPasswordApp.java:153)
+	at java.desktop/javax.swing.AbstractButton.fireActionPerformed(AbstractButton.java:1972)
+	at java.desktop/javax.swing.AbstractButton$Handler.actionPerformed(AbstractButton.java:2314)
+	at java.desktop/javax.swing.DefaultButtonModel.fireActionPerformed(DefaultButtonModel.java:407)
+	at java.desktop/javax.swing.DefaultButtonModel.setPressed(DefaultButtonModel.java:262)
+	at java.desktop/javax.swing.plaf.basic.BasicButtonListener.mouseReleased(BasicButtonListener.java:279)
+	at java.desktop/java.awt.Component.processMouseEvent(Component.java:6621)
+	at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3398)
+	at java.desktop/java.awt.Component.processEvent(Component.java:6386)
+	at java.desktop/java.awt.Container.processEvent(Container.java:2266)
+	at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:4996)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2324)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4828)
+	at java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948)
+	at java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4575)
+	at java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2310)
+	at java.desktop/java.awt.Window.dispatchEventImpl(Window.java:2780)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4828)
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:98)
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:747)
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:745)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87)
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:744)
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101)
+	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90)
+
+Jul 21, 2025 9:02:47 PM MyPasswordApp actionPerformed
+SEVERE: Error generating password
+java.lang.IllegalArgumentException: Please select at least one option!
+	at MyPasswordApp.generatePassword(MyPasswordApp.java:181)
+	at MyPasswordApp.actionPerformed(MyPasswordApp.java:153)
+	at java.desktop/javax.swing.AbstractButton.fireActionPerformed(AbstractButton.java:1972)
+	at java.desktop/javax.swing.AbstractButton$Handler.actionPerformed(AbstractButton.java:2314)
+	at java.desktop/javax.swing.DefaultButtonModel.fireActionPerformed(DefaultButtonModel.java:407)
+	at java.desktop/javax.swing.DefaultButtonModel.setPressed(DefaultButtonModel.java:262)
+	at java.desktop/javax.swing.plaf.basic.BasicButtonListener.mouseReleased(BasicButtonListener.java:279)
+	at java.desktop/java.awt.Component.processMouseEvent(Component.java:6621)
+	at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3398)
+	at java.desktop/java.awt.Component.processEvent(Component.java:6386)
+	at java.desktop/java.awt.Container.processEvent(Container.java:2266)
+	at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:4996)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2324)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4828)
+	at java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948)
+	at java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4575)
+	at java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2310)
+	at java.desktop/java.awt.Window.dispatchEventImpl(Window.java:2780)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4828)
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:98)
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:747)
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:745)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87)
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:744)
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101)
+	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90)
+
+Jul 21, 2025 9:02:52 PM MyPasswordApp actionPerformed
+INFO: Generated password: diPB1NGKKZYDA (Strength: Strength: Good)
+Jul 21, 2025 9:02:52 PM MyPasswordApp actionPerformed
+INFO: Generated password: 40vAYGGWDJFIK (Strength: Strength: Good)
+Jul 21, 2025 9:02:56 PM MyPasswordApp actionPerformed
+INFO: Generated password: QivWattmEB<)_ (Strength: Strength: Good)
+Jul 21, 2025 9:02:59 PM MyPasswordApp copyToClipboard
+INFO: Password copied to clipboard: QivWattmEB<)_
+Jul 21, 2025 9:06:38 PM MyPasswordApp toggleTheme
+INFO: Theme toggled to Light
+Jul 21, 2025 9:06:40 PM MyPasswordApp toggleTheme
+INFO: Theme toggled to Dark
+Jul 21, 2025 9:06:42 PM MyPasswordApp toggleTheme
+INFO: Theme toggled to Light
+Jul 21, 2025 9:06:53 PM MyPasswordApp actionPerformed
+INFO: Generated password: 0iv(a@cW0-?ch (Strength: Strength: Strong)
+Jul 21, 2025 9:06:54 PM MyPasswordApp actionPerformed
+INFO: Generated password: 4LvXGTE7@9qh0 (Strength: Strength: Strong)
+Jul 21, 2025 9:06:54 PM MyPasswordApp actionPerformed
+INFO: Generated password: 95vfaoqjTj-(L (Strength: Strength: Strong)
+Jul 21, 2025 9:06:55 PM MyPasswordApp actionPerformed
+INFO: Generated password: DY1%3maon@12! (Strength: Strength: Strong)
+Jul 21, 2025 9:07:00 PM MyPasswordApp actionPerformed
+INFO: Generated password: =2)iEoB(xYoN6 (Strength: Strength: Strong)
+Jul 21, 2025 9:07:03 PM MyPasswordApp actionPerformed
+INFO: Generated password: 7m6Y137>t+ftd (Strength: Strength: Good)
+Jul 21, 2025 9:07:08 PM MyPasswordApp actionPerformed
+INFO: Generated password: dB7-1GDEQRJ=K (Strength: Strength: Good)
+Jul 21, 2025 9:07:12 PM MyPasswordApp actionPerformed
+INFO: Generated password: dxVy@hs#s*rJ$ (Strength: Strength: Good)
+Jul 21, 2025 9:07:13 PM MyPasswordApp actionPerformed
+INFO: Generated password: aevY6zGwucCNb (Strength: Strength: Good)
+Jul 21, 2025 9:07:17 PM MyPasswordApp actionPerformed
+INFO: Generated password: 28nYA4PX8Ysvv (Strength: Strength: Good)
+Jul 21, 2025 9:07:17 PM MyPasswordApp actionPerformed
+INFO: Generated password: 448yAhIEY1IWa (Strength: Strength: Good)
+Jul 21, 2025 9:07:27 PM MyPasswordApp actionPerformed
+SEVERE: Error generating password
+java.lang.IllegalArgumentException: Please select at least one option!
+	at MyPasswordApp.generatePassword(MyPasswordApp.java:181)
+	at MyPasswordApp.actionPerformed(MyPasswordApp.java:153)
+	at java.desktop/javax.swing.AbstractButton.fireActionPerformed(AbstractButton.java:1972)
+	at java.desktop/javax.swing.AbstractButton$Handler.actionPerformed(AbstractButton.java:2314)
+	at java.desktop/javax.swing.DefaultButtonModel.fireActionPerformed(DefaultButtonModel.java:407)
+	at java.desktop/javax.swing.DefaultButtonModel.setPressed(DefaultButtonModel.java:262)
+	at java.desktop/javax.swing.plaf.basic.BasicButtonListener.mouseReleased(BasicButtonListener.java:279)
+	at java.desktop/java.awt.Component.processMouseEvent(Component.java:6621)
+	at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3398)
+	at java.desktop/java.awt.Component.processEvent(Component.java:6386)
+	at java.desktop/java.awt.Container.processEvent(Container.java:2266)
+	at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:4996)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2324)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4828)
+	at java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948)
+	at java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4575)
+	at java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2310)
+	at java.desktop/java.awt.Window.dispatchEventImpl(Window.java:2780)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4828)
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:98)
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:747)
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:745)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87)
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:744)
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101)
+	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90)
+
+Jul 21, 2025 9:07:29 PM MyPasswordApp actionPerformed
+SEVERE: Error generating password
+java.lang.IllegalArgumentException: Please select at least one option!
+	at MyPasswordApp.generatePassword(MyPasswordApp.java:181)
+	at MyPasswordApp.actionPerformed(MyPasswordApp.java:153)
+	at java.desktop/javax.swing.AbstractButton.fireActionPerformed(AbstractButton.java:1972)
+	at java.desktop/javax.swing.AbstractButton$Handler.actionPerformed(AbstractButton.java:2314)
+	at java.desktop/javax.swing.DefaultButtonModel.fireActionPerformed(DefaultButtonModel.java:407)
+	at java.desktop/javax.swing.DefaultButtonModel.setPressed(DefaultButtonModel.java:262)
+	at java.desktop/javax.swing.plaf.basic.BasicButtonListener.mouseReleased(BasicButtonListener.java:279)
+	at java.desktop/java.awt.Component.processMouseEvent(Component.java:6621)
+	at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3398)
+	at java.desktop/java.awt.Component.processEvent(Component.java:6386)
+	at java.desktop/java.awt.Container.processEvent(Container.java:2266)
+	at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:4996)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2324)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4828)
+	at java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948)
+	at java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4575)
+	at java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2310)
+	at java.desktop/java.awt.Window.dispatchEventImpl(Window.java:2780)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4828)
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:98)
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:747)
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:745)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87)
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:744)
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101)
+	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90)
+
+Jul 21, 2025 9:08:24 PM MyPasswordApp toggleTheme
+INFO: Theme toggled to Dark
+Jul 21, 2025 9:08:42 PM MyPasswordApp toggleTheme
+INFO: Theme toggled to Light
+Jul 21, 2025 9:08:43 PM MyPasswordApp toggleTheme
+INFO: Theme toggled to Dark
+Jul 21, 2025 9:09:22 PM MyPasswordApp toggleTheme
+INFO: Theme toggled to Light
+Jul 21, 2025 9:09:23 PM MyPasswordApp toggleTheme
+INFO: Theme toggled to Dark
+Jul 21, 2025 9:09:24 PM MyPasswordApp toggleTheme
+INFO: Theme toggled to Light
+Jul 21, 2025 9:09:25 PM MyPasswordApp toggleTheme
+INFO: Theme toggled to Dark
+Jul 21, 2025 9:09:34 PM MyPasswordApp actionPerformed
+INFO: Generated password: 54u3a9sLLcB^! (Strength: Strength: Strong)
+Jul 21, 2025 9:09:34 PM MyPasswordApp actionPerformed
+INFO: Generated password: dIv2@L=rtMkI0 (Strength: Strength: Strong)
+Jul 21, 2025 9:09:35 PM MyPasswordApp actionPerformed
+INFO: Generated password: d6vYvroX9ki@- (Strength: Strength: Strong)
+Jul 21, 2025 9:09:35 PM MyPasswordApp actionPerformed
+INFO: Generated password: DivUANeL1?J$q (Strength: Strength: Strong)
+Jul 21, 2025 9:09:36 PM MyPasswordApp actionPerformed
+INFO: Generated password: M31WaZasi6l5( (Strength: Strength: Strong)
+Jul 21, 2025 9:09:39 PM MyPasswordApp actionPerformed
+INFO: Generated password: yHK^bTI6Ct%OJ (Strength: Strength: Strong)
+Jul 21, 2025 9:09:40 PM MyPasswordApp actionPerformed
+INFO: Generated password: <2Q!?iyE*OSaG (Strength: Strength: Strong)
+Jul 21, 2025 9:09:43 PM MyPasswordApp actionPerformed
+INFO: Generated password: d2vyalgf9vy5z (Strength: Strength: Weak)
+Jul 21, 2025 9:09:44 PM MyPasswordApp actionPerformed
+INFO: Generated password: d4vi_4w(e9c_- (Strength: Strength: Good)
+Jul 21, 2025 9:09:45 PM MyPasswordApp actionPerformed
+INFO: Generated password: 3iVYA&^7wzgc4 (Strength: Strength: Strong)
+Jul 21, 2025 9:09:49 PM MyPasswordApp actionPerformed
+INFO: Generated password: d89YCR8XVKJP5 (Strength: Strength: Good)
+Jul 21, 2025 9:09:49 PM MyPasswordApp actionPerformed
+INFO: Generated password: D18@325()QD51 (Strength: Strength: Good)
+Jul 21, 2025 9:09:51 PM MyPasswordApp actionPerformed
+INFO: Generated password: Da7y5rDLDDpm_ (Strength: Strength: Good)
+Jul 21, 2025 9:09:52 PM MyPasswordApp actionPerformed
+INFO: Generated password: DGV9cSC@@osf% (Strength: Strength: Strong)
+Jul 21, 2025 9:09:52 PM MyPasswordApp actionPerformed
+INFO: Generated password: h62U8v^inkTlf (Strength: Strength: Strong)
+Jul 21, 2025 9:09:55 PM MyPasswordApp actionPerformed
+INFO: Generated password: e409AhrSCNVrd (Strength: Strength: Good)
+Jul 21, 2025 9:09:55 PM MyPasswordApp actionPerformed
+INFO: Generated password: D5P7awOaD2ve2 (Strength: Strength: Good)
+Jul 21, 2025 9:09:56 PM MyPasswordApp actionPerformed
+INFO: Generated password: 7I6Ya7qO0yg8k (Strength: Strength: Good)
+Jul 21, 2025 9:10:00 PM MyPasswordApp actionPerformed
+SEVERE: Error generating password
+java.lang.IllegalArgumentException: Please select at least one option!
+	at MyPasswordApp.generatePassword(MyPasswordApp.java:181)
+	at MyPasswordApp.actionPerformed(MyPasswordApp.java:153)
+	at java.desktop/javax.swing.AbstractButton.fireActionPerformed(AbstractButton.java:1972)
+	at java.desktop/javax.swing.AbstractButton$Handler.actionPerformed(AbstractButton.java:2314)
+	at java.desktop/javax.swing.DefaultButtonModel.fireActionPerformed(DefaultButtonModel.java:407)
+	at java.desktop/javax.swing.DefaultButtonModel.setPressed(DefaultButtonModel.java:262)
+	at java.desktop/javax.swing.plaf.basic.BasicButtonListener.mouseReleased(BasicButtonListener.java:279)
+	at java.desktop/java.awt.Component.processMouseEvent(Component.java:6621)
+	at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3398)
+	at java.desktop/java.awt.Component.processEvent(Component.java:6386)
+	at java.desktop/java.awt.Container.processEvent(Container.java:2266)
+	at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:4996)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2324)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4828)
+	at java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948)
+	at java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4575)
+	at java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2310)
+	at java.desktop/java.awt.Window.dispatchEventImpl(Window.java:2780)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4828)
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:98)
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:747)
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:745)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87)
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:744)
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101)
+	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90)
+
+Jul 21, 2025 9:10:04 PM MyPasswordApp actionPerformed
+SEVERE: Error generating password
+java.lang.IllegalArgumentException: Please select at least one option!
+	at MyPasswordApp.generatePassword(MyPasswordApp.java:181)
+	at MyPasswordApp.actionPerformed(MyPasswordApp.java:153)
+	at java.desktop/javax.swing.AbstractButton.fireActionPerformed(AbstractButton.java:1972)
+	at java.desktop/javax.swing.AbstractButton$Handler.actionPerformed(AbstractButton.java:2314)
+	at java.desktop/javax.swing.DefaultButtonModel.fireActionPerformed(DefaultButtonModel.java:407)
+	at java.desktop/javax.swing.DefaultButtonModel.setPressed(DefaultButtonModel.java:262)
+	at java.desktop/javax.swing.plaf.basic.BasicButtonListener.mouseReleased(BasicButtonListener.java:279)
+	at java.desktop/java.awt.Component.processMouseEvent(Component.java:6621)
+	at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3398)
+	at java.desktop/java.awt.Component.processEvent(Component.java:6386)
+	at java.desktop/java.awt.Container.processEvent(Container.java:2266)
+	at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:4996)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2324)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4828)
+	at java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948)
+	at java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4575)
+	at java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516)
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2310)
+	at java.desktop/java.awt.Window.dispatchEventImpl(Window.java:2780)
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4828)
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:98)
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:747)
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:745)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87)
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:744)
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101)
+	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90)
+
+Jul 21, 2025 9:10:07 PM MyPasswordApp actionPerformed
+INFO: Generated password: dI3PaYLDVEIPP (Strength: Strength: Good)
+Jul 21, 2025 9:10:08 PM MyPasswordApp actionPerformed
+INFO: Generated password: DiVELZXGWIWZG (Strength: Strength: Weak)
+Jul 21, 2025 9:10:12 PM MyPasswordApp actionPerformed
+INFO: Generated password: 7iV8a@Me2)KJ+ (Strength: Strength: Strong)
+Jul 21, 2025 9:10:13 PM MyPasswordApp actionPerformed
+INFO: Generated password: d89yaGR3asIhS (Strength: Strength: Good)
+Jul 21, 2025 9:10:13 PM MyPasswordApp actionPerformed
+INFO: Generated password: 4IV2TBZlKK4Lu (Strength: Strength: Good)
+Jul 21, 2025 9:10:14 PM MyPasswordApp actionPerformed
+INFO: Generated password: 3iVxai<vsM4le (Strength: Strength: Good)
+Jul 21, 2025 9:10:14 PM MyPasswordApp actionPerformed
+INFO: Generated password: dILYaScOElmok (Strength: Strength: Weak)
+Jul 21, 2025 9:10:21 PM MyPasswordApp copyToClipboard
+INFO: Password copied to clipboard: dILYaScOElmok
+Oct 21, 2025 8:44:02 PM MyPasswordApp toggleTheme
+INFO: Theme toggled to Light
+Oct 21, 2025 8:44:03 PM MyPasswordApp toggleTheme
+INFO: Theme toggled to Dark
